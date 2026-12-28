@@ -5,5 +5,5 @@
 level: "INFO"
 wandb_enabled: false
 wandb_project: "project_name"
-wandb_entity: "bench-mfg"
+wandb_entity: "mfg-research"
 wandb_log_interval: 1
